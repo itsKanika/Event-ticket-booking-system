@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  color: #f8f7ff;
+  background: #0d0b16;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0d0b16;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+}
+
+.field {
+  width: 100%;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid #302a45;
+  background: #171421;
+  padding: 0 13px;
+  color: #f8f7ff;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.field::placeholder {
+  color: #786f8d;
+}
+
+.field:focus {
+  border-color: #9b6cff;
+  background: #1b1728;
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.16);
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  color: #aaa2ba;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eventhub-shell .bg-white {
+  background-color: #171421 !important;
+}
+
+.eventhub-shell .bg-slate-50 {
+  background-color: #15121f !important;
+}
+
+.eventhub-shell .bg-slate-100 {
+  background-color: #242039 !important;
+}
+
+.eventhub-shell .bg-slate-200 {
+  background-color: #302a45 !important;
+}
+
+.eventhub-shell .border-slate-100,
+.eventhub-shell .border-slate-200,
+.eventhub-shell .border-slate-300 {
+  border-color: #2c2740 !important;
+}
+
+.eventhub-shell .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #2c2740 !important;
+}
+
+.eventhub-shell .text-slate-950,
+.eventhub-shell .text-slate-900 {
+  color: #f8f7ff !important;
+}
+
+.eventhub-shell .text-slate-800,
+.eventhub-shell .text-slate-700,
+.eventhub-shell .text-slate-600 {
+  color: #d3ccdf !important;
+}
+
+.eventhub-shell .text-slate-500,
+.eventhub-shell .text-slate-400 {
+  color: #968ba8 !important;
+}
+
+.eventhub-shell .text-orange-600,
+.eventhub-shell .text-orange-700 {
+  color: #c4a3ff !important;
+}
+
+.eventhub-shell .bg-slate-950:not(.hero-panel) {
+  background-color: #8b5cf6 !important;
+  color: #0d0b16 !important;
+}
+
+.eventhub-shell .hero-panel {
+  background-color: #0d0b16 !important;
+  color: #fff !important;
+}
+
+.eventhub-shell .bg-orange-400.text-slate-950 {
+  color: #0d0b16 !important;
+}
+
+.eventhub-shell .hover\:bg-slate-100:hover {
+  background-color: #242039 !important;
+}
+
+.eventhub-shell .hover\:text-slate-950:hover {
+  color: #fff !important;
+}
+
+.eventhub-shell .eventhub-filter .field {
+  border-color: #302a45;
+  background: #171421;
+}
+
+.eventhub-shell .eventhub-filter .field:focus {
+  border-color: #9b6cff;
+}
+
+.quick-filter {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  padding: 7px 12px;
+  color: #aaa2ba;
+  font-size: 12px;
+  font-weight: 700;
+  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.quick-filter:hover,
+.quick-filter-active {
+  border-color: rgba(155, 108, 255, 0.55);
+  background: rgba(139, 92, 246, 0.16);
+  color: #e0d4ff;
+}
+
+.filter-label {
+  display: block;
+  margin-bottom: 7px;
+  color: #8e849f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+::selection {
+  background: #8b5cf6;
+  color: #fff;
+}
